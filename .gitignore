@@ -1,0 +1,11 @@
+# File generati da Gradle e dalla compilazione
+build/
+.gradle/
+
+# File di configurazione locale degli IDE (IntelliJ / VS Code)
+.idea/
+*.iml
+.vscode/
+
+# File di sistema macOS
+.DS_Store
